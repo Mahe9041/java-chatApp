@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.*.local
+.env.local
+dist/
+coverage/
+
+# Mac / Apple
+.DS_Store
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Java / Spring Boot / Maven
+server-java/target/
+server-java/logs/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Eclipse 
+.project
+.classpath
+.settings/
+.metadata/

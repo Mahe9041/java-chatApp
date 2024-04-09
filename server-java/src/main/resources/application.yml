@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: server
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/chatapp}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/chatapp}
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+jwt:
+  secret: ${JWT_SECRET:SuperSecretKeyThatNeedsToBeLongEnoughForHS256AndAtLeast256Bits}
+  expiration: 86400000

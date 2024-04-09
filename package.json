@@ -1,0 +1,19 @@
+{
+  "name": "chatapp",
+  "private": true,
+  "workspaces": [
+    "client",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "concurrently \"mvn spring-boot:run -f server-java/pom.xml\" \"npm run dev -w client\"",
+    "build": "npm run build -w shared && mvn clean package -f server-java/pom.xml && npm run build -w client",
+    "lint": "npm run lint -w client",
+    "type-check": "npm run type-check -w client",
+    "tokens:build": "tsx client/scripts/build-tokens.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "tsx": "^4.7.0"
+  }
+}
